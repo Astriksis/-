@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "data_size": 100,
+    "use_numpy": true,
+    "generated_at": "2026-12-06 15:40:47"
+  },
+  "statistics": {
+    "mean": 526.79,
+    "median": 520.0,
+    "std_dev": 271.7156342575819,
+    "variance": 73829.3859,
+    "min": 43.0,
+    "max": 976.0
+  },
+  "top_correlations": [
+    {
+      "pair": [
+        89,
+        774
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        89,
+        655
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        89,
+        439
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        774,
+        655
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        774,
+        439
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        655,
+        439
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        86,
+        698
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        86,
+        201
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        86,
+        94
+      ],
+      "correlation": 1.0
+    },
+    {
+      "pair": [
+        698,
+        201
+      ],
+      "correlation": 1.0
+    }
+  ]
+}
